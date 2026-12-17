@@ -24,7 +24,7 @@ if ($mysqli->affected_rows) {
 
     $mail = require __DIR__ . "/mailer.php";
 
-    $mail->setFrom("sidharthvnair3@gmail.com");
+    $mail->setFrom(getenv("MAIL_FROM_ADDRESS") ?: $mail->Username);
     $mail->addAddress($email);
     $mail->Subject = "Password Reset";
     $mail->Body = <<<END

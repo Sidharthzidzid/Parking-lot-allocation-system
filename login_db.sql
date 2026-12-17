@@ -38,8 +38,8 @@ CREATE TABLE `feedback` (
 --
 
 INSERT INTO `feedback` (`email`, `comment`, `id`) VALUES
-('sidharthvnair3@gmail.com', 'Hello world', 1),
-('sidharthvnair3@gmail.com', 'This is a test ', 2);
+('demo-feedback@example.com', 'Hello world', 1),
+('demo-feedback@example.com', 'This is a test ', 2);
 
 -- --------------------------------------------------------
 
@@ -62,7 +62,7 @@ CREATE TABLE `user` (
 --
 
 INSERT INTO `user` (`id`, `first_name`, `last_name`, `email_id`, `password_hash`, `reset_token_hash`, `reset_token_expires_at`) VALUES
-(1, 'Sidharth', 'v nair', 'zidlab00@gmail.com', '$2y$10$4m7XPYYmrYd8VN2GsMrefut1cZQ6XpajFOcvSYRQ9qvgHwEjPuLbC', NULL, NULL);
+(1, 'Sidharth', 'v nair', 'test-user@example.com', '$2y$10$4m7XPYYmrYd8VN2GsMrefut1cZQ6XpajFOcvSYRQ9qvgHwEjPuLbC', NULL, NULL);
 
 --
 -- Indexes for dumped tables
